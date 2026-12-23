@@ -1,92 +1,44 @@
 # Arms & Dealt
 
-A parody spy-thriller recruitment site — for a gym and a poker night.
+A recruitment site for elite operatives. The arms are biceps. The dealing is cards.
 
-Built with **React + Vite + Tailwind CSS**.
+Made by [Lucie Oken](https://www.linkedin.com/in/lucieoken/)
 
----
+![Are you built for this business, in tall poster type on midnight navy](docs/readme/hero.jpg)
 
-## Local Development
+## The idea
+
+A spoof spy-thriller site for a gym and a poker night. The whole joke rests on playing it straight, so it borrows the seriousness of an arms-dealer movie poster and a casino at 2am: navy, charcoal, gold, condensed capitals and classified stamps. Nobody on the page ever admits they're talking about arm day.
+
+## How it plays
+
+- **Turn over the cards.** The operation is dealt face down. Tap each card to read your briefing.
+- **Read the intel.** Testimonials from operatives whose names have been redacted.
+- **Join us.** The application is a dossier form where you declare your suit.
+
+![Three playing cards flip over one by one to reveal Arms Acquisition, Strategic Dealing and Field Operations](docs/readme/cards.gif)
+
+## How it's made
+
+React, Vite and Tailwind CSS, set in Bebas Neue and Inter. Applications go through Netlify Forms.
+
+**One interesting thing:** the card flip is plain CSS. Each card is two panels back to back in 3D space, and a click only turns the pair around.
+
+## Run it
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173
+## Put it online
 
----
+**Netlify is the best fit**, because the application form only collects answers there. Connect the repo with the build command `npm run build` and the publish folder `dist`, or drag the `dist` folder onto [netlify.com/drop](https://netlify.com/drop).
 
-## Build
+**GitHub Pages works too**, without the form. Set `base` in `vite.config.js` to `'/arms-and-dealt/'`, run `npm run deploy`, then choose the `gh-pages` branch under Settings, Pages.
 
-```bash
-npm run build
-```
+## Change it
 
-Output goes to `./dist`.
+The cards and testimonials are lists at the top of `src/pages/Home.jsx`. The application form is `src/pages/Apply.jsx`. Colors and fonts are in `tailwind.config.js`.
 
----
-
-## Deployment
-
-### Option 1 — Netlify Drop (Quickest)
-
-1. Run the build:
-   ```bash
-   npm run build
-   ```
-2. Go to **[netlify.com/drop](https://netlify.com/drop)**
-3. Drag the `dist/` folder into the browser window
-4. Done — Netlify gives you a live URL instantly
-
-No account required for a one-off drop. Sign up to keep the URL and redeploy later.
-
----
-
-### Option 2 — GitHub Pages
-
-**One-time setup:**
-
-1. **Set your repo name in `vite.config.js`:**
-   ```js
-   // vite.config.js
-   export default defineConfig({
-     plugins: [react()],
-     base: '/arms-and-dealt/',  // ← replace with your actual repo name
-   })
-   ```
-
-2. **Update `homepage` in `package.json`:**
-   ```json
-   "homepage": "https://YOUR-GITHUB-USERNAME.github.io/arms-and-dealt"
-   ```
-
-3. **Install the `gh-pages` package** (already in devDependencies, just install):
-   ```bash
-   npm install
-   ```
-
-4. **Deploy:**
-   ```bash
-   npm run deploy
-   ```
-   This runs `npm run build` first (via `predeploy`), then pushes the `dist/` folder to a `gh-pages` branch on your repo.
-
-5. **Enable GitHub Pages** in your repo settings:
-   - Go to **Settings → Pages**
-   - Set source to **Branch: `gh-pages`**, folder: `/ (root)`
-   - Save
-
-Your site will be live at `https://YOUR-USERNAME.github.io/arms-and-dealt/`
-
-> **Note:** The app uses `HashRouter` for routing, so React Router works on GitHub Pages without any redirect config.
-
----
-
-## Stack
-
-- [React 18](https://react.dev/)
-- [React Router v6](https://reactrouter.com/) (HashRouter)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS v3](https://tailwindcss.com/)
-- [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) + [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
+All operatives are fictional. Any resemblance to real biceps is a coincidence.
